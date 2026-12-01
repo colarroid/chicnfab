@@ -86,11 +86,16 @@ export default function Header() {
           <Link href="/" className="hdr-logo" onMouseEnter={() => setHover(null)}><Logo /></Link>
 
           <div className="hdr-right" onMouseEnter={() => setHover(null)}>
-            <button className="desktop-up" onClick={() => setSearch((s) => !s)}>Search</button>
             <Link href="#" className="desktop-up">Customer Care</Link>
-            <Link href="#" className="desktop-up">Sign In</Link>
-            <button onClick={() => setBagOpen(true)} aria-label={`Bag, ${count} items`}>
-              Bag{count > 0 ? ` (${count})` : ""}
+            <button className="hdr-icon desktop-up" onClick={() => setSearch((s) => !s)} aria-label="Search">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4"><circle cx="10.5" cy="10.5" r="7" /><path d="M20.5 20.5l-5-5" /></svg>
+            </button>
+            <Link href="#" className="hdr-icon desktop-up" aria-label="Sign in">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4"><circle cx="12" cy="8" r="4" /><path d="M4 21c1.4-4 4.4-6 8-6s6.6 2 8 6" /></svg>
+            </Link>
+            <button className="hdr-icon hdr-bag" onClick={() => setBagOpen(true)} aria-label={`Bag, ${count} items`}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4"><path d="M4.5 8h15l-1.2 13H5.7L4.5 8z" /><path d="M8.5 8V6.5a3.5 3.5 0 017 0V8" /></svg>
+              {count > 0 && <span className="hdr-count">{count}</span>}
             </button>
           </div>
         </div>
