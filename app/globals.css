@@ -105,7 +105,19 @@ h1, h2, h3 { margin: 0; line-height: 1.2; font-weight: 400; }
 .card-info { display: grid; gap: 4px; }
 .card-name { font-size: 16px; line-height: 1.4; }
 .card-price { font-size: 14px; }
-.swatches { font-size: 12px; color: var(--muted); }
+.card-media { display: block; }
+.card-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+
+/* Colour swatches: round like the reference (the one exception to square corners) */
+.swatches-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.sw { display: inline-flex; border-radius: 50%; border: 0.8px solid #757575; padding: 1px; outline: 0.8px solid transparent; outline-offset: 1px; transition: outline-color .15s; }
+.sw span { display: block; border-radius: 50%; }
+.sw-sm .sw span { width: 12px; height: 12px; }
+.sw-md .sw span { width: 20px; height: 20px; }
+.sw-md { gap: 10px; }
+.sw:hover { outline-color: #9a9a9a; }
+.sw.on { outline-color: #000; }
+.sw-more { font-size: 12px; color: var(--muted); }
 
 .editorial { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; margin-top: 96px; background: #f6f6f4; }
 .editorial-media { aspect-ratio: 4/5; }

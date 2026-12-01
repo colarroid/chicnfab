@@ -4,10 +4,11 @@ import { useState } from "react";
 import { Product } from "@/lib/products";
 import { formatPrice } from "@/lib/brand";
 import { useCart } from "@/components/Cart";
+import Swatches from "@/components/Swatches";
 
-export default function BuyBox({ p }: { p: Product }) {
+export default function BuyBox({ p, initialColor }: { p: Product; initialColor?: string }) {
   const { add } = useCart();
-  const [color, setColor] = useState(p.colors[0]);
+  const [color, setColor] = useState(initialColor && p.colors.includes(initialColor) ? initialColor : p.colors[0]);
   const [size, setSize] = useState(p.sizes.length === 1 ? p.sizes[0] : "");
   const [warn, setWarn] = useState(false);
 
@@ -20,11 +21,7 @@ export default function BuyBox({ p }: { p: Product }) {
 
         <div className="opt">
           <span className="opt-label">Colour: <strong>{color}</strong></span>
-          <div className="chips">
-            {p.colors.map((c) => (
-              <button key={c} className={`chip ${c === color ? "on" : ""}`} onClick={() => setColor(c)}>{c}</button>
-            ))}
-          </div>
+          <Swatches colors={p.colors} value={color} onChange={setColor} size="md" />
         </div>
 
         {p.sizes.length > 1 && (

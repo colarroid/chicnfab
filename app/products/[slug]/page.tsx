@@ -14,8 +14,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return { title: getProduct(slug)?.name ?? "Product" };
 }
 
-export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function ProductPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ slug: string }>;
+  searchParams: Promise<{ color?: string }>;
+}) {
   const { slug } = await params;
+  const { color } = await searchParams;
   const p = getProduct(slug);
   if (!p) notFound();
   const col = getCollection(p.collection);
@@ -30,7 +37,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <div className="pdp-gallery">
           {[0, 1, 2, 3].map((i) => <Placeholder key={i} className="ratio-portrait" />)}
         </div>
-        <BuyBox p={p} />
+        <BuyBox key={color ?? ""} p={p} initialColor={color} />
       </div>
       {related.length > 0 && (
         <section className="section">
