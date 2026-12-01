@@ -48,8 +48,10 @@ export default function Footer() {
           <Link href="#">Pinterest</Link>
         </div>
       </div>
+      <div className="footer-logo">
+        <Logo className="logo-xl" />
+      </div>
       <div className="footer-base">
-        <Logo className="logo-sm" />
         <span className="muted small">© {new Date().getFullYear()} {BRAND.name}. All rights reserved.</span>
         <span className="muted small"><Link href="#">Privacy</Link> · <Link href="#">Terms</Link></span>
       </div>

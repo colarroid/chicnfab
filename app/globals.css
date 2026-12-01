@@ -232,3 +232,7 @@ legend { margin-bottom: 12px; }
   mask: url("/logo.png") center / contain no-repeat;
 }
 .logo-sm { height: 28px; }
+
+/* Big logo across the bottom of the footer */
+.footer-logo { display: flex; justify-content: center; padding: 24px var(--gutter) 40px; border-top: 1px solid var(--line); }
+.logo-xl { width: min(100%, 1100px); height: auto; }
