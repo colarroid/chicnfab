@@ -1,6 +1,10 @@
 // The main menu. Each top item opens a panel of grouped links.
 // Edit labels and links here; collection pages live at /collections/<slug>.
 
+import { CATEGORY_CARDS } from "./products";
+
+// Ready-to-Wear > Categories uses the same list as the home page category cards.
+
 export type NavGroup = { title: string; links: { label: string; href: string }[] };
 export type NavItem = { label: string; href: string; groups: NavGroup[] };
 
@@ -24,14 +28,7 @@ export const NAV: NavItem[] = [
         { label: "New In", href: "/collections/new-arrivals" },
         { label: "Bestsellers", href: "/collections/dresses" },
       ] },
-      { title: "Categories", links: [
-        { label: "Dresses", href: "/collections/dresses" },
-        { label: "Gowns", href: "/collections/dresses" },
-        { label: "Tops & Knits", href: "/collections/dresses" },
-        { label: "Skirts & Trousers", href: "/collections/dresses" },
-        { label: "Jackets & Coats", href: "/collections/dresses" },
-        { label: "View All", href: "/collections/dresses" },
-      ] },
+      { title: "Categories", links: CATEGORY_CARDS.map((c) => ({ label: c.label, href: c.href })) },
       { title: "Edits", links: [
         { label: "Evening Shop", href: "/collections/dresses" },
         { label: "Day Shop", href: "/collections/dresses" },
