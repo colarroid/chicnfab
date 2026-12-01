@@ -59,10 +59,6 @@ export default function Header() {
 
   return (
     <>
-      <div className="announce">
-        <em>Complimentary shipping on all orders</em>
-      </div>
-
       <header className={`hdr hdr-${mode} ${isHome ? "hdr-home" : ""}`} onMouseLeave={() => setHover(null)}>
         <div className="hdr-row">
           <div className="hdr-left">

@@ -1,12 +1,4 @@
-/* Header and menus. The menu colour is --nav-bg (gold) in globals.css. */
-
-.announce {
-  height: var(--announce-h);
-  display: flex; align-items: center; justify-content: flex-end;
-  padding: 0 var(--gutter);
-  background: #f5f4f2; color: var(--fg);
-  font-size: 14px; line-height: 1;
-}
+/* Header and menus. The dark menu colour is --nav-bg in globals.css. */
 
 .hdr {
   position: sticky; top: 0; z-index: 40;
@@ -51,7 +43,7 @@
 .mega {
   position: absolute; left: 0; right: 0; top: 100%;
   background: var(--nav-bg); color: var(--nav-fg);
-  border-top: 1px solid rgba(0,0,0,.12);
+  border-top: 1px solid rgba(255,255,255,.15);
   padding: 28px var(--gutter) 36px;
   display: grid; gap: 40px;
   animation: drop .25s ease;
@@ -120,5 +112,4 @@
 }
 @media (max-width: 760px) {
   .hdr-logo .logo { height: 32px; }
-  .announce { justify-content: center; font-size: 12px; }
 }
