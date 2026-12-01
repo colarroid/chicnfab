@@ -5,7 +5,7 @@
   display: flex; align-items: center; justify-content: flex-end;
   padding: 0 var(--gutter);
   background: #f5f4f2; color: var(--fg);
-  font-size: 12px;
+  font-size: 14px; line-height: 1;
 }
 
 .hdr {
@@ -29,7 +29,7 @@
 
 .hdr-links { display: flex; gap: 28px; }
 .hdr-links a, .hdr-right a, .hdr-right button {
-  font-size: 13px; font-weight: 400; letter-spacing: .01em;
+  font-size: 16px; font-weight: 400; letter-spacing: var(--track);
   line-height: var(--header-h);
 }
 .hdr-links a { position: relative; }
@@ -45,7 +45,7 @@
 .hdr-icon { width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; }
 
 .hdr-logo {
-  font-family: var(--font-serif), Georgia, serif;
+  font-family: var(--font-display), Georgia, serif;
   font-size: 32px; letter-spacing: .22em; white-space: nowrap;
   padding-left: .22em; /* balances the trailing letter-spacing */
 }
@@ -61,16 +61,16 @@
 }
 .mega-cols { display: flex; gap: clamp(48px, 9vw, 140px); }
 .mega-col { display: grid; gap: 12px; align-content: start; }
-.mega-col a { font-size: 13px; opacity: .92; }
+.mega-col a { font-size: 14px; opacity: .92; }
 .mega-col a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
 .grp-title {
-  font-size: 13px; width: max-content;
+  font-size: 14px; width: max-content;
   border-bottom: 1px solid currentColor; padding-bottom: 4px; margin-bottom: 6px;
 }
 .mega-title {
-  font-family: var(--font-serif), Georgia, serif;
-  font-size: clamp(40px, 4.4vw, 64px); line-height: 1;
-  text-transform: uppercase; letter-spacing: .01em;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(36px, 3.4vw, 48px); line-height: 1.2;
+  text-transform: uppercase; letter-spacing: var(--track);
 }
 @keyframes drop { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 
@@ -83,8 +83,7 @@
 }
 .search-panel input {
   width: 100%; border: 0; border-bottom: 1px solid var(--fg);
-  padding: 10px 0; font-size: 22px; outline: none; background: transparent;
-  font-family: var(--font-serif), serif;
+  padding: 10px 0; font-size: 20px; outline: none; background: transparent;
 }
 .search-results { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
 
@@ -104,16 +103,16 @@
 
 .side-top { display: grid; gap: 14px; justify-items: start; }
 .side-top button, .side-title {
-  font-family: var(--font-serif), Georgia, serif;
-  font-size: clamp(30px, 7vw, 40px); line-height: 1.05;
-  text-transform: uppercase; text-align: left;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(30px, 7vw, 40px); line-height: 1.2;
+  text-transform: uppercase; letter-spacing: var(--track); text-align: left;
 }
-.side-util { margin-top: auto; display: grid; gap: 10px; font-size: 13px; padding-top: 40px; }
+.side-util { margin-top: auto; display: grid; gap: 10px; font-size: 14px; padding-top: 40px; }
 
-.side-back { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; margin: -32px 0 24px; align-self: flex-start; }
+.side-back { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; margin: -32px 0 24px; align-self: flex-start; }
 .side-title { margin-bottom: 40px; }
 .side-grp { display: grid; gap: 14px; justify-items: start; margin-bottom: 40px; }
-.side-grp a { font-size: 13px; }
+.side-grp a { font-size: 14px; }
 
 /* Which controls show at which width */
 .tablet-down { display: none !important; }
@@ -124,5 +123,5 @@
 }
 @media (max-width: 760px) {
   .hdr-logo { font-size: 20px; letter-spacing: .16em; padding-left: .16em; }
-  .announce { justify-content: center; font-size: 11px; }
+  .announce { justify-content: center; font-size: 12px; }
 }
