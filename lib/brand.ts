@@ -1,7 +1,7 @@
 // Change the brand here — it is used in the header, footer and page titles.
 export const BRAND = {
   name: "CHIC N FAB",
-  tagline: "Ready-to-wear, bridal and accessories",
+  tagline: "Ready-to-wear and accessories",
   currency: "USD",
 };
 

@@ -32,7 +32,6 @@ export default function Footer() {
           <span className="eyebrow">Shop</span>
           <Link href="/collections/new-arrivals">New arrivals</Link>
           <Link href="/collections/dresses">Dresses</Link>
-          <Link href="/collections/bridal">Bridal</Link>
           <Link href="/collections/accessories">Accessories</Link>
         </div>
         <div>
