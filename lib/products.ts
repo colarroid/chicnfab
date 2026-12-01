@@ -34,7 +34,6 @@ export const CATEGORY_CARDS = [
   { label: "Chic Separates", href: "/collections/chic-separates" },
   { label: "Jumpsuits", href: "/collections/jumpsuits" },
   { label: "Tops", href: "/collections/tops" },
-  { label: "More Styles", href: "/collections/new-arrivals" },
 ];
 
 const SIZES = ["0", "2", "4", "6", "8", "10", "12"];
