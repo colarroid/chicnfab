@@ -17,6 +17,24 @@ export const COLLECTIONS: Collection[] = [
   { slug: "dresses", name: "Dresses", blurb: "Day dresses, cocktail and evening." },
   { slug: "bridal", name: "Bridal", blurb: "Gowns and pieces for the wedding day and beyond." },
   { slug: "accessories", name: "Accessories", blurb: "Bags, earrings and finishing touches." },
+  { slug: "two-piece-sets", name: "Two Piece Sets", blurb: "Matching tops and bottoms, made to be worn together." },
+  { slug: "kaftans", name: "Kaftans", blurb: "Flowing kaftans for every occasion." },
+  { slug: "lace-styles", name: "Lace Styles", blurb: "Lace dresses, tops and sets." },
+  { slug: "chic-separates", name: "Chic Separates", blurb: "Blouses, skirts and trousers to mix and match." },
+  { slug: "jumpsuits", name: "Jumpsuits", blurb: "One-piece looks, day to evening." },
+  { slug: "tops", name: "Tops", blurb: "Blouses and statement tops." },
+];
+
+// The "Shop by Category" cards under the home page hero, in order.
+export const CATEGORY_CARDS = [
+  { label: "Dresses", href: "/collections/dresses" },
+  { label: "Two Piece Sets", href: "/collections/two-piece-sets" },
+  { label: "Kaftans", href: "/collections/kaftans" },
+  { label: "Lace Styles", href: "/collections/lace-styles" },
+  { label: "Chic Separates", href: "/collections/chic-separates" },
+  { label: "Jumpsuits", href: "/collections/jumpsuits" },
+  { label: "Tops", href: "/collections/tops" },
+  { label: "More Styles", href: "/collections/new-arrivals" },
 ];
 
 const SIZES = ["0", "2", "4", "6", "8", "10", "12"];

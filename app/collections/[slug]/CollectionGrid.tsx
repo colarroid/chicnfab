@@ -38,7 +38,9 @@ export default function CollectionGrid({ products }: { products: Product[] }) {
       <div className="grid">
         {shown.map((p) => <ProductCard key={p.slug} p={p} />)}
       </div>
-      {shown.length === 0 && <p className="muted center">No pieces in this colour yet.</p>}
+      {shown.length === 0 && (
+        <p className="muted center">{products.length === 0 ? "New pieces are coming soon." : "No pieces in this colour yet."}</p>
+      )}
     </>
   );
 }

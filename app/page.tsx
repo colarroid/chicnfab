@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Placeholder from "@/components/Placeholder";
 import ProductCard from "@/components/ProductCard";
-import { PRODUCTS } from "@/lib/products";
+import { PRODUCTS, CATEGORY_CARDS } from "@/lib/products";
 
 export default function Home() {
   const newIn = PRODUCTS.filter((p) => p.isNew).slice(0, 4);
@@ -16,21 +16,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="split">
-        <Link href="/collections/dresses" className="split-item">
-          <Placeholder className="ratio-portrait" />
-          <div className="split-copy">
-            <h2 className="serif">Evening</h2>
-            <span className="link-under light">Shop dresses</span>
-          </div>
-        </Link>
-        <Link href="/collections/bridal" className="split-item">
-          <Placeholder className="ratio-portrait" />
-          <div className="split-copy">
-            <h2 className="serif">Bridal</h2>
-            <span className="link-under light">Explore bridal</span>
-          </div>
-        </Link>
+      <section className="cats">
+        <h2 className="serif cats-title">Shop by Category</h2>
+        <div className="cats-row">
+          {CATEGORY_CARDS.map((c) => (
+            <Link key={c.label} href={c.href} className="cat">
+              <Placeholder className="cat-img" />
+              <span className="cat-label">{c.label}</span>
+            </Link>
+          ))}
+        </div>
       </section>
 
       <section className="section">
