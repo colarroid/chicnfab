@@ -5,12 +5,15 @@
   --line: #e4e4e4;
   --ph: #d9d9d9;
   --ph-2: #cfcfcf;
-  --accent: #111111;
+  --gold: #c5a253;       /* brand gold: menus and main buttons */
+  --gold-dark: #b08d40;  /* hover */
+  --on-gold: #111111;    /* text on gold */
+  --accent: var(--gold);
   --gutter: 40px;
   --header-h: 72px;
   --announce-h: 32px;
-  --nav-bg: #2a1a22; /* dark menu colour: change to taste */
-  --nav-fg: #ffffff;
+  --nav-bg: var(--gold);
+  --nav-fg: var(--on-gold);
   /* Type: display = uppercase headings, sans = everything else */
   --track: 0.02em;
 }
@@ -50,8 +53,8 @@ h1, h2, h3 { margin: 0; line-height: 1.2; font-weight: 400; }
 /* Links and buttons */
 .link-under { font-size: 14px; letter-spacing: var(--track); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
 .btn { display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 32px; font-size: 14px; font-weight: 500; letter-spacing: var(--track); transition: background .2s, color .2s; }
-.btn-solid { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
-.btn-solid:hover { background: #333; }
+.btn-solid { background: var(--accent); color: var(--on-gold); border: 1px solid var(--accent); }
+.btn-solid:hover { background: var(--gold-dark); border-color: var(--gold-dark); }
 .btn-outline { border: 1px solid var(--fg); }
 .btn-outline:hover { background: var(--fg); color: #fff; }
 .full { width: 100%; }

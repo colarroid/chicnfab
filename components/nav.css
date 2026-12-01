@@ -1,4 +1,4 @@
-/* Header and menus. The dark menu colour is --nav-bg in globals.css. */
+/* Header and menus. The menu colour is --nav-bg (gold) in globals.css. */
 
 .announce {
   height: var(--announce-h);
@@ -51,7 +51,7 @@
 .mega {
   position: absolute; left: 0; right: 0; top: 100%;
   background: var(--nav-bg); color: var(--nav-fg);
-  border-top: 1px solid rgba(255,255,255,.15);
+  border-top: 1px solid rgba(0,0,0,.12);
   padding: 28px var(--gutter) 36px;
   display: grid; gap: 40px;
   animation: drop .25s ease;
