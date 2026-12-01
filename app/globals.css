@@ -182,6 +182,7 @@ legend { margin-bottom: 12px; }
 .footer-news { text-align: center; padding: 64px var(--gutter); display: grid; gap: 16px; justify-items: center; border-bottom: 1px solid var(--line); }
 .footer-news h3 { font-size: clamp(22px, 2.4vw, 30px); max-width: 560px; }
 .news-form { display: flex; gap: 8px; width: min(480px, 100%); }
+.news-form .btn { flex-shrink: 0; white-space: nowrap; }
 .footer-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding: 48px var(--gutter); }
 .footer-cols div { display: grid; gap: 10px; align-content: start; }
 .footer-cols .eyebrow { margin-bottom: 6px; font-family: var(--font-display), Georgia, serif; font-size: 18px; }
@@ -223,5 +224,11 @@ legend { margin-bottom: 12px; }
   .news-form { flex-direction: column; }
 }
 
-.wordmark { font-family: var(--font-display), Georgia, serif; letter-spacing: 0.22em; white-space: nowrap; }
-.wordmark.small { font-size: 16px; }
+/* Script logo, filled with the current text colour */
+.logo {
+  display: inline-block; height: 40px; aspect-ratio: 1370 / 455;
+  background-color: currentColor;
+  -webkit-mask: url("/logo.png") center / contain no-repeat;
+  mask: url("/logo.png") center / contain no-repeat;
+}
+.logo-sm { height: 28px; }

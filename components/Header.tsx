@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { BRAND } from "@/lib/brand";
+import Logo from "./Logo";
 import { NAV } from "@/lib/nav";
 import { PRODUCTS } from "@/lib/products";
 import { useCart } from "./Cart";
@@ -87,7 +87,7 @@ export default function Header() {
             </nav>
           </div>
 
-          <Link href="/" className="hdr-logo" onMouseEnter={() => setHover(null)}>{BRAND.name}</Link>
+          <Link href="/" className="hdr-logo" onMouseEnter={() => setHover(null)}><Logo /></Link>
 
           <div className="hdr-right" onMouseEnter={() => setHover(null)}>
             <button className="desktop-up" onClick={() => setSearch((s) => !s)}>Search</button>

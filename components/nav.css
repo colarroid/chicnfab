@@ -44,11 +44,8 @@
 
 .hdr-icon { width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; }
 
-.hdr-logo {
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 32px; letter-spacing: .22em; white-space: nowrap;
-  padding-left: .22em; /* balances the trailing letter-spacing */
-}
+.hdr-logo { display: flex; align-items: center; }
+.hdr-logo .logo { height: 46px; }
 
 /* Desktop panel */
 .mega {
@@ -122,6 +119,6 @@
   .hdr-right { gap: 20px; }
 }
 @media (max-width: 760px) {
-  .hdr-logo { font-size: 20px; letter-spacing: .16em; padding-left: .16em; }
+  .hdr-logo .logo { height: 32px; }
   .announce { justify-content: center; font-size: 12px; }
 }

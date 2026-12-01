@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { BRAND } from "@/lib/brand";
+import Logo from "./Logo";
 
 export default function Footer() {
   const [done, setDone] = useState(false);
@@ -48,7 +49,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-base">
-        <span className="wordmark small">{BRAND.name}</span>
+        <Logo className="logo-sm" />
         <span className="muted small">© {new Date().getFullYear()} {BRAND.name}. All rights reserved.</span>
         <span className="muted small"><Link href="#">Privacy</Link> · <Link href="#">Terms</Link></span>
       </div>
