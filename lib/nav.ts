@@ -29,25 +29,6 @@ export const NAV: NavItem[] = [
         { label: "Bestsellers", href: "/collections/dresses" },
       ] },
       { title: "Categories", links: CATEGORY_CARDS.map((c) => ({ label: c.label, href: c.href })) },
-      { title: "Edits", links: [
-        { label: "Evening Shop", href: "/collections/dresses" },
-        { label: "Day Shop", href: "/collections/dresses" },
-      ] },
-    ],
-  },
-  {
-    label: "Bridal",
-    href: "/collections/bridal",
-    groups: [
-      { title: "Categories", links: [
-        { label: "Bridal Gowns", href: "/collections/bridal" },
-        { label: "Reception", href: "/collections/bridal" },
-        { label: "Bridal Accessories", href: "/collections/bridal" },
-        { label: "View All", href: "/collections/bridal" },
-      ] },
-      { title: "Services", links: [
-        { label: "Book a Fitting", href: "#" },
-      ] },
     ],
   },
   {
