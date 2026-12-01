@@ -80,7 +80,8 @@ h1, h2, h3 { margin: 0; line-height: 1.2; font-weight: 400; }
 /* Home */
 .hero { position: relative; height: calc(100vh - var(--announce-h)); min-height: 480px; }
 .hero-media { position: absolute; inset: 0; height: 100%; background: linear-gradient(180deg, #c4c4c4 0%, #a9a9a9 100%); }
-.hero-copy { position: absolute; left: 0; right: 0; bottom: 64px; text-align: center; display: grid; gap: 16px; justify-items: center; color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.15); }
+/* Hero text sits on the right of the slide, vertically centred */
+.hero-copy { position: absolute; right: calc(var(--gutter) + 4vw); top: 50%; transform: translateY(-50%); max-width: 560px; text-align: right; display: grid; gap: 16px; justify-items: end; color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.15); }
 .hero-copy h1 { font-size: clamp(36px, 4.4vw, 56px); }
 
 .cats { padding: 56px var(--gutter) 8px; background: #f6f6f4; }
@@ -205,6 +206,7 @@ legend { margin-bottom: 12px; }
   .cat-label { font-size: 15px; }
   :root { --gutter: 16px; --header-h: 56px; }
   .hero { height: 78vh; }
+  .hero-copy { right: var(--gutter); top: auto; bottom: 48px; transform: none; max-width: calc(100% - 2 * var(--gutter)); }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 28px 10px; }
   .section { padding-top: 64px; }
   .editorial { grid-template-columns: 1fr; margin-top: 64px; }
